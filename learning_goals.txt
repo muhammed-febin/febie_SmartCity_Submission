@@ -1,0 +1,4 @@
+1. Learn node.js and build responsive websites for co-oporate companies.
+2. Learn GitHub Postman and deployers like netlify and versel to study backend and to practice backend.
+3. Learn backend and its correct structures to deploy a web without any errors.
+4. Learnt how to write code in correct format how to reuse it. 
